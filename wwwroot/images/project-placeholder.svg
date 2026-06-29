@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" fill="#13131a"/>
+  <rect x="24" y="24" width="552" height="292" rx="8" fill="#16161f" stroke="#1c1c28" stroke-width="1"/>
+  <rect x="44" y="60" width="200" height="12" rx="3" fill="#2a2a3a"/>
+  <rect x="44" y="90" width="140" height="10" rx="3" fill="#1c1c28"/>
+  <rect x="44" y="130" width="512" height="100" rx="6" fill="#1c1c28"/>
+  <rect x="44" y="250" width="80" height="22" rx="11" fill="#6c63ff22"/>
+  <rect x="136" y="250" width="80" height="22" rx="11" fill="#6c63ff22"/>
+  <text x="300" y="320" font-family="Inter,sans-serif" font-size="12" fill="#404055" text-anchor="middle">Add project screenshot · /wwwroot/images/</text>
+</svg>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Yusuf Hacıoğlu — Backend Developer & Process Automation Specialist. Enterprise software engineering, .NET, SQL, and business process automation." />
+    <meta name="keywords" content="backend developer, .NET, ASP.NET Core, C#, process automation, Kofax RPA, SQL, enterprise software, Izmir" />
+    <meta name="author" content="Yusuf Hacıoğlu" />
+    <meta property="og:title" content="Yusuf Hacıoğlu — Backend Developer & Process Automation Specialist" />
+    <meta property="og:description" content="Enterprise software engineer specializing in .NET, SQL, and intelligent process automation." />
+    <meta property="og:type" content="website" />
+    <title>@ViewData["Title"] — Yusuf Hacıoğlu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+</head>
+<body>
+    <div id="theme-toggle-wrapper">
+        <button id="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark mode">
+            <span class="icon-sun">☀</span>
+            <span class="icon-moon">◑</span>
+        </button>
+    </div>
+
+    <nav id="main-nav" role="navigation" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">YH<span class="nav-logo-dot">.</span></a>
+            <ul class="nav-links" role="list">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer id="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© @DateTime.Now.Year Yusuf Hacıoğlu. Built with ASP.NET Core 9.</p>
+            <div class="footer-links">
+                <a href="https://linkedin.com/in/yusuf-hacioglu" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+                <a href="https://github.com/kacocki" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+                <a href="mailto:yusufhacioglu1996@gmail.com" aria-label="Email">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/site.js"></script>
+</body>
+</html>

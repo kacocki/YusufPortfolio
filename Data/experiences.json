@@ -1,0 +1,81 @@
+[
+  {
+    "Title": "Digital Process Specialist",
+    "Company": "Akdeniz Chemson",
+    "Location": "Izmir, Turkey",
+    "StartDate": "Apr 2024",
+    "EndDate": "Feb 2026",
+    "IsCurrent": false,
+    "CompanyType": "Manufacturing & Chemicals Enterprise",
+    "Summary": "Led the design and delivery of enterprise automation and software solutions for a multi-department chemical manufacturing organization. Served as the technical lead across process automation, document management, and internal application development initiatives.",
+    "Achievements": [
+      "Designed, developed, and delivered 10+ automation solutions using Kofax RPA, each targeting specific operational bottlenecks across finance, procurement, and logistics departments — eliminating thousands of hours of manual effort annually.",
+      "Participated in the full project lifecycle of an M-Files enterprise document management implementation — from requirements analysis and system configuration through deployment, user acceptance testing, and go-live support.",
+      "Engineered SQL views and structured report templates in MS SQL Server and Report Builder, providing business stakeholders with accurate, real-time operational data to support strategic decision-making.",
+      "Built internal .NET Windows Forms desktop applications using LLBLGen ORM, enabling teams to manage domain-specific workflows outside the scope of existing enterprise systems.",
+      "Performed PL/SQL development and query optimization using Oracle TOAD, resolving data access performance issues in production environments.",
+      "Led ISO 27001 audit preparation — authored new information security policies, updated existing governance documentation, and coordinated cross-departmental compliance activities."
+    ],
+    "Technologies": ["C#", ".NET Framework", "Kofax RPA", "M-Files", "MS SQL Server", "Oracle", "PL/SQL", "LLBLGen ORM", "Report Builder", "TOAD", "Windows Forms"]
+  },
+  {
+    "Title": "Software Support Consultant",
+    "Company": "Inposia by Avalara",
+    "Location": "Izmir, Turkey",
+    "StartDate": "Aug 2020",
+    "EndDate": "Mar 2024",
+    "IsCurrent": false,
+    "CompanyType": "Global Tax & E-Invoicing SaaS",
+    "Summary": "Provided technical support and solution implementation for enterprise clients using Avalara's e-invoicing and EDI platform. Gained deep expertise in XML/XSLT-based document transformation, secure B2B communication protocols, and SLA-driven incident management.",
+    "Achievements": [
+      "Managed and resolved a high volume of client support incidents within defined SLAs, maintaining service quality standards in a fast-paced global environment.",
+      "Developed and maintained XSLT transformation templates for invoice visualization, directly improving the accuracy and compliance of financial document rendering for enterprise clients.",
+      "Implemented AS2 and OFTP2 certificate exchanges for secure partner communications, enabling clients to meet EDI compliance requirements and onboard new trading partners efficiently.",
+      "Acted as technical liaison between clients and the product engineering team, systematically triaging, documenting, and escalating complex technical issues to resolution."
+    ],
+    "Technologies": ["XSLT", "XML", "AS2", "OFTP2", "REST", "SOAP", "JSON", "EDI", "Ticketing Systems"]
+  },
+  {
+    "Title": "Software Engineering Intern",
+    "Company": "ASTRON (Yaşar Bilgi)",
+    "Location": "Izmir, Turkey",
+    "StartDate": "Aug 2018",
+    "EndDate": "Sep 2018",
+    "IsCurrent": false,
+    "CompanyType": "IT Services",
+    "Summary": "Contributed to web application development using Java Spring Framework and MySQL, gaining hands-on experience in full-stack development and relational database design.",
+    "Achievements": [
+      "Built and integrated backend services using Java Spring Framework for an internal web application.",
+      "Designed and implemented MySQL database schemas, developing foundational SQL and relational modeling skills."
+    ],
+    "Technologies": ["Java", "Spring Framework", "MySQL", "HTML", "CSS"]
+  },
+  {
+    "Title": "Software Engineering Intern",
+    "Company": "VESTEL",
+    "Location": "Manisa, Turkey",
+    "StartDate": "Jun 2018",
+    "EndDate": "Jul 2018",
+    "IsCurrent": false,
+    "CompanyType": "Consumer Electronics & Manufacturing",
+    "Summary": "Supported the Test Systems Group in developing and maintaining internal desktop applications using .NET Windows Forms.",
+    "Achievements": [
+      "Assisted in development and enhancement of .NET Windows Forms desktop applications used by the test engineering team."
+    ],
+    "Technologies": [".NET", "Windows Forms", "C#", "Visual Basic"]
+  },
+  {
+    "Title": "R&D Engineering Intern",
+    "Company": "VESTEL",
+    "Location": "Manisa, Turkey",
+    "StartDate": "Jul 2017",
+    "EndDate": "Aug 2017",
+    "IsCurrent": false,
+    "CompanyType": "Consumer Electronics & Manufacturing",
+    "Summary": "Worked within the Set-Top Box R&D department, gaining exposure to deep learning methodologies applied to embedded systems research.",
+    "Achievements": [
+      "Supported deep learning research activities within the Set-Top Box Systems and Design R&D group."
+    ],
+    "Technologies": ["Deep Learning", "Python", "Research Tools"]
+  }
+]

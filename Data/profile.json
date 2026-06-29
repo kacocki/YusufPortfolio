@@ -1,0 +1,20 @@
+{
+  "FullName": "Yusuf Hacıoğlu",
+  "Title": "Backend Developer & Process Automation Specialist",
+  "Subtitle": "Enterprise Software Engineer",
+  "Tagline": "Building systems that eliminate friction, scale with confidence, and deliver real business value.",
+  "AboutShort": "Backend developer with enterprise experience in .NET, SQL, and process automation. I design and implement systems that solve real operational problems — from document management pipelines to multi-department automation platforms.",
+  "AboutLong": "I'm a backend-focused software engineer with a track record of delivering enterprise-grade solutions across manufacturing, finance, and document management domains. My work sits at the intersection of software development and business process engineering — I don't just write code, I identify where systems break down and architect solutions that last.\n\nOver the course of my career, I've led and contributed to automation platforms that replaced manual workflows for cross-functional teams, participated in full project lifecycles for document management systems, and built data-driven reporting infrastructure used by business stakeholders. I bring both technical depth and practical business acumen to every engagement.\n\nI'm particularly drawn to problems involving system integration, process orchestration, and enterprise data flow — the kind of challenges that require understanding both the technical architecture and the organizational context it operates in.",
+  "Location": "Izmir, Türkiye",
+  "Email": "yusufhacioglu1996@gmail.com",
+  "Phone": "+90 536 685 10 05",
+  "LinkedIn": "https://linkedin.com/in/yusuf-hacioglu",
+  "GitHub": "https://github.com/kacocki",
+  "ProfileImage": "/images/profile-picture.JPEG",
+  "KeyValues": [
+    "Clean, maintainable architecture over quick fixes",
+    "Automation that creates measurable operational impact",
+    "Systems built to integrate, not to isolate",
+    "Continuous improvement through data and feedback"
+  ]
+}

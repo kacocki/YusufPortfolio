@@ -1,0 +1,369 @@
+@model HomeViewModel
+@{
+    ViewData["Title"] = "Backend Developer & Process Automation Specialist";
+}
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section id="hero" class="hero-section" aria-labelledby="hero-name">
+    <div class="hero-inner">
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="mono-tag">BACKEND / ENTERPRISE / AUTOMATION</span>
+            </div>
+            <h1 id="hero-name" class="hero-name">@Model.Profile.FullName</h1>
+            <h2 class="hero-title">@Model.Profile.Title</h2>
+            <p class="hero-tagline">@Model.Profile.Tagline</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+            </div>
+            <div class="hero-meta">
+                <span class="hero-meta-item">
+                    <span class="meta-dot"></span>
+                    @Model.Profile.Location
+                </span>
+                <span class="hero-meta-item">
+                    <span class="meta-dot"></span>
+                    Open to opportunities
+                </span>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="profile-frame">
+                <img src="@Model.Profile.ProfileImage" alt="Yusuf Hacıoğlu" class="profile-img" width="320" height="320" />
+            </div>
+            <div class="hero-tech-grid" aria-hidden="true">
+                <span class="tech-pill">C#</span>
+                <span class="tech-pill">ASP.NET Core</span>
+                <span class="tech-pill">SQL</span>
+                <span class="tech-pill">PL/SQL</span>
+                <span class="tech-pill">Kofax RPA</span>
+                <span class="tech-pill">M-Files</span>
+                <span class="tech-pill">.NET</span>
+            </div>
+        </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-label">scroll</span>
+    </div>
+</section>
+
+<!-- ============================================================
+     ABOUT SECTION
+     ============================================================ -->
+<section id="about" class="section about-section" aria-labelledby="about-heading">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label mono-tag">WHO I AM</span>
+            <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                @foreach (var paragraph in Model.Profile.AboutLong.Split('\n', StringSplitOptions.RemoveEmptyEntries))
+                {
+                    <p>@paragraph</p>
+                }
+            </div>
+            <div class="about-aside">
+                <div class="about-card">
+                    <h3 class="about-card-title">Engineering Principles</h3>
+                    <ul class="values-list" role="list">
+                        @foreach (var value in Model.Profile.KeyValues)
+                        {
+                            <li class="values-item">
+                                <span class="values-marker" aria-hidden="true">→</span>
+                                @value
+                            </li>
+                        }
+                    </ul>
+                </div>
+                <div class="about-card about-card-edu">
+                    <h3 class="about-card-title">Education</h3>
+                    <div class="edu-item">
+                        <span class="edu-degree">B.Sc. Computer Engineering</span>
+                        <span class="edu-school">Manisa Celal Bayar University</span>
+                        <span class="edu-year">2014 – 2020</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     ACHIEVEMENTS / METRICS SECTION
+     ============================================================ -->
+<section id="highlights" class="section highlights-section" aria-labelledby="highlights-heading">
+    <div class="container">
+        <div class="section-header section-header-centered">
+            <span class="section-label mono-tag">CAREER HIGHLIGHTS</span>
+            <h2 id="highlights-heading" class="section-title">By the Numbers</h2>
+        </div>
+        <div class="achievements-grid">
+            @foreach (var a in Model.Achievements)
+            {
+                <div class="achievement-card reveal-on-scroll">
+                    <div class="achievement-icon" aria-hidden="true">
+                        <svg class="icon" data-feather="@a.Icon"></svg>
+                    </div>
+                    <div class="achievement-metric">@a.Metric</div>
+                    <div class="achievement-label">@a.Label</div>
+                    <p class="achievement-desc">@a.Description</p>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     SKILLS SECTION
+     ============================================================ -->
+<section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label mono-tag">TECHNICAL EXPERTISE</span>
+            <h2 id="skills-heading" class="section-title">Skills</h2>
+        </div>
+        <div class="skills-grid">
+            @foreach (var category in Model.SkillCategories)
+            {
+                <div class="skill-category reveal-on-scroll">
+                    <div class="skill-category-header">
+                        <svg class="icon" data-feather="@category.Icon" aria-hidden="true"></svg>
+                        <h3 class="skill-category-name">@category.Name</h3>
+                    </div>
+                    <ul class="skill-list" role="list">
+                        @foreach (var skill in category.Skills)
+                        {
+                            <li class="skill-item">
+                                <div class="skill-item-top">
+                                    <span class="skill-name">@skill.Name</span>
+                                    <span class="skill-level skill-level--@skill.Level.ToLower()">@skill.Level</span>
+                                </div>
+                                <div class="skill-bar" role="progressbar" aria-valuenow="@skill.Proficiency" aria-valuemin="0" aria-valuemax="100" aria-label="@skill.Name proficiency: @skill.Level">
+                                    <div class="skill-bar-fill" style="--target-width: @skill.Proficiency%"></div>
+                                </div>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     EXPERIENCE TIMELINE SECTION
+     ============================================================ -->
+<section id="experience" class="section experience-section" aria-labelledby="experience-heading">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label mono-tag">PROFESSIONAL HISTORY</span>
+            <h2 id="experience-heading" class="section-title">Experience</h2>
+        </div>
+        <div class="timeline">
+            @foreach (var (exp, idx) in Model.Experiences.Select((e, i) => (e, i)))
+            {
+                <article class="timeline-item reveal-on-scroll" aria-label="@exp.Title at @exp.Company">
+                    <div class="timeline-connector" aria-hidden="true">
+                        <div class="timeline-dot"></div>
+                        @if (idx < Model.Experiences.Count - 1)
+                        {
+                            <div class="timeline-line"></div>
+                        }
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <div class="timeline-title-group">
+                                <h3 class="timeline-role">@exp.Title</h3>
+                                <span class="timeline-company">@exp.Company</span>
+                                <span class="timeline-company-type">@exp.CompanyType</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-period">@exp.StartDate — @exp.EndDate</span>
+                                <span class="timeline-location">@exp.Location</span>
+                                @if (exp.IsCurrent)
+                                {
+                                    <span class="timeline-current-badge">Current</span>
+                                }
+                            </div>
+                        </div>
+                        <p class="timeline-summary">@exp.Summary</p>
+                        @if (exp.Achievements.Count > 0)
+                        {
+                            <ul class="timeline-achievements" role="list">
+                                @foreach (var achievement in exp.Achievements)
+                                {
+                                    <li class="timeline-achievement-item">@achievement</li>
+                                }
+                            </ul>
+                        }
+                        @if (exp.Technologies.Count > 0)
+                        {
+                            <div class="timeline-tech-stack" aria-label="Technologies used">
+                                @foreach (var tech in exp.Technologies)
+                                {
+                                    <span class="tech-tag">@tech</span>
+                                }
+                            </div>
+                        }
+                    </div>
+                </article>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS SECTION
+     ============================================================ -->
+<section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label mono-tag">SELECTED WORK</span>
+            <h2 id="projects-heading" class="section-title">Projects</h2>
+            <p class="section-subtitle">Case studies derived from real enterprise engagements. Each represents a distinct business problem, a deliberate technical solution, and a measurable outcome.</p>
+        </div>
+        <div class="projects-grid">
+            @foreach (var project in Model.Projects)
+            {
+                <article class="project-card reveal-on-scroll @(project.IsFeatured ? "project-card--featured" : "")" id="project-@project.Id">
+                    <div class="project-image-frame">
+                        <img src="@project.ImagePath" alt="@project.Title screenshot" class="project-img" loading="lazy" width="600" height="340" />
+                        <span class="project-category-badge">@project.Category</span>
+                    </div>
+                    <div class="project-body">
+                        <header class="project-header">
+                            <h3 class="project-title">@project.Title</h3>
+                            <span class="project-duration">@project.Duration</span>
+                        </header>
+                        <div class="project-detail">
+                            <div class="project-detail-block">
+                                <h4 class="project-detail-label">The Problem</h4>
+                                <p class="project-detail-text">@project.BusinessProblem</p>
+                            </div>
+                            <div class="project-detail-block">
+                                <h4 class="project-detail-label">The Solution</h4>
+                                <p class="project-detail-text">@project.Solution</p>
+                            </div>
+                            <div class="project-detail-block">
+                                <h4 class="project-detail-label">Impact</h4>
+                                <p class="project-detail-text project-impact">@project.Impact</p>
+                            </div>
+                        </div>
+                        @if (project.KeyContributions.Count > 0)
+                        {
+                            <div class="project-contributions">
+                                <h4 class="project-detail-label">Key Contributions</h4>
+                                <ul class="contributions-list" role="list">
+                                    @foreach (var contribution in project.KeyContributions)
+                                    {
+                                        <li>@contribution</li>
+                                    }
+                                </ul>
+                            </div>
+                        }
+                        <div class="project-tech-stack" aria-label="Technologies used">
+                            @foreach (var tech in project.Technologies)
+                            {
+                                <span class="tech-tag">@tech</span>
+                            }
+                        </div>
+                    </div>
+                </article>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     CERTIFICATIONS SECTION
+     ============================================================ -->
+<section id="certifications" class="section certifications-section" aria-labelledby="certifications-heading">
+    <div class="container">
+        <div class="section-header section-header-centered">
+            <span class="section-label mono-tag">CREDENTIALS</span>
+            <h2 id="certifications-heading" class="section-title">Certifications</h2>
+        </div>
+        <div class="certifications-grid">
+            @foreach (var cert in Model.Certifications)
+            {
+                <div class="cert-card reveal-on-scroll @(cert.IsPending ? "cert-card--pending" : "")">
+                    <div class="cert-icon" aria-hidden="true">
+                        <svg class="icon" data-feather="award"></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-name">@cert.Name</h3>
+                        <span class="cert-issuer">@cert.Issuer</span>
+                        @if (cert.IsPending)
+                        {
+                            <span class="cert-pending-badge">In Progress</span>
+                        }
+                        else
+                        {
+                            <span class="cert-date">Issued @cert.Date</span>
+                        }
+                    </div>
+                </div>
+            }
+            <div class="cert-placeholder-card reveal-on-scroll">
+                <div class="cert-icon" aria-hidden="true">
+                    <svg class="icon" data-feather="plus-circle"></svg>
+                </div>
+                <div class="cert-info">
+                    <p class="cert-placeholder-text">More certifications coming soon</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+<section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+    <div class="container">
+        <div class="contact-inner">
+            <div class="contact-content">
+                <span class="section-label mono-tag">GET IN TOUCH</span>
+                <h2 id="contact-heading" class="section-title">Let's Talk</h2>
+                <p class="contact-intro">I'm open to backend engineering roles, enterprise software projects, and automation consulting. If you have a problem worth solving — I'd like to hear about it.</p>
+                <div class="contact-links">
+                    <a href="mailto:@Model.Profile.Email" class="contact-link contact-link--email">
+                        <svg class="icon" data-feather="mail" aria-hidden="true"></svg>
+                        <span>@Model.Profile.Email</span>
+                    </a>
+                    <a href="@Model.Profile.LinkedIn" target="_blank" rel="noopener noreferrer" class="contact-link contact-link--linkedin">
+                        <svg class="icon" data-feather="linkedin" aria-hidden="true"></svg>
+                        <span>linkedin.com/in/yusuf-hacioglu</span>
+                    </a>
+                    <a href="@Model.Profile.GitHub" target="_blank" rel="noopener noreferrer" class="contact-link contact-link--github">
+                        <svg class="icon" data-feather="github" aria-hidden="true"></svg>
+                        <span>github.com/kacocki</span>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-visual" aria-hidden="true">
+                <div class="contact-code-block">
+                    <div class="code-block-header">
+                        <span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span>
+                        <span class="code-filename">contact.cs</span>
+                    </div>
+                    <pre class="code-content"><code><span class="code-keyword">var</span> engineer = <span class="code-keyword">new</span> Engineer
+{
+    Name = <span class="code-string">"Yusuf Hacıoğlu"</span>,
+    Role = <span class="code-string">"Backend Developer"</span>,
+    Available = <span class="code-bool">true</span>,
+    Stack = [<span class="code-string">"C#"</span>, <span class="code-string">".NET"</span>, <span class="code-string">"SQL"</span>]
+};
+
+<span class="code-comment">// Ready to solve hard problems.</span>
+engineer.Hire();</code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
