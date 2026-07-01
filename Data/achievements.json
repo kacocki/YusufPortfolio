@@ -9,30 +9,31 @@
     "Metric": "5+",
     "Label": "Years of Enterprise Experience",
     "Description": "Consistent delivery in manufacturing, financial software, and enterprise technology environments",
-    "Icon": "briefcase"
-  },
-  {
-    "Metric": "3",
-    "Label": "Enterprise Systems Integrated",
-    "Description": "M-Files DMS, Oracle EBS, and Kofax RPA operating cohesively within a single enterprise architecture",
-    "Icon": "git-merge"
+    "Icon": "trending-up"
   },
   {
     "Metric": "ISO 27001",
     "Label": "Audit Leadership",
     "Description": "Led annual information security audit preparation, authoring governance documentation and coordinating compliance activities",
     "Icon": "shield"
-  },
-  {
-    "Metric": "Multi-Domain",
-    "Label": "Protocol Expertise",
-    "Description": "Hands-on implementation of REST, SOAP, XSLT, AS2, OFTP2, and EDI across real production systems",
-    "Icon": "layers"
-  },
-  {
-    "Metric": "Full Lifecycle",
-    "Label": "Project Ownership",
-    "Description": "From requirements and architecture through development, testing, deployment, and ongoing maintenance",
-    "Icon": "refresh-cw"
   }
+  //{
+  //  "Metric": "3",
+  //  "Label": "Enterprise Systems Integrated",
+  //  "Description": "M-Files DMS, Oracle EBS, and Kofax RPA operating cohesively within a single enterprise architecture",
+  //  "Icon": "git-merge"
+  //},
+
+  //{
+  //  "Metric": "Multi-Domain",
+  //  "Label": "Protocol Expertise",
+  //  "Description": "Hands-on implementation of REST, SOAP, XSLT, AS2, OFTP2, and EDI across real production systems",
+  //  "Icon": "layers"
+  //},
+  //{
+  //  "Metric": "Full Lifecycle",
+  //  "Label": "Project Ownership",
+  //  "Description": "From requirements and architecture through development, testing, deployment, and ongoing maintenance",
+  //  "Icon": "refresh-cw"
+  //}
 ]

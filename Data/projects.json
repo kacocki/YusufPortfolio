@@ -1,75 +1,95 @@
 [
   {
+    "Id": "personal-portfolio-website",
+    "Title": "Personal Portfolio Website",
+    "Category": "Web Development",
+    "BusinessProblem": "As a backend-focused engineer, having a static CV was insufficient to demonstrate technical depth, project ownership, and architectural thinking to modern recruiters and engineering managers.",
+    "Solution": "Designed and built a full-stack portfolio using ASP.NET Core 9 MVC following Clean Architecture principles. Implemented a service layer with dependency injection for JSON-based content management — eliminating any database dependency. Dark/light theme support, scroll-driven animations, and full mobile responsiveness were built with vanilla CSS and JavaScript, without any frontend framework or build pipeline.",
+    "Impact": "A production-ready, self-hosted portfolio that positions backend expertise front and center — demonstrating not just what I've worked on, but how I think about architecture, maintainability, and developer experience.",
+    "Technologies": [ "ASP.NET Core 9", "C#", "MVC", "Razor Views", "JSON", "Vanilla CSS", "JavaScript", "Dependency Injection" ],
+    "KeyContributions": [
+      "Clean Architecture implementation: Models, ViewModels, Services, Controllers fully separated",
+      "Zero-database content management via strongly-typed JSON deserialization and DI-registered singleton service",
+      "Dark/light theme system using CSS custom properties with localStorage persistence",
+      "IntersectionObserver-based scroll animations and skill bar reveals — no external libraries",
+      "Fully responsive layout from 320px mobile to wide desktop with accessible navigation"
+    ],
+    "ImagePath": "/images/portfolio.png",
+    "IsFeatured": true,
+    "Duration": "2026"
+  },
+  {
+    "Id": "ai-powered-flight-booking-platform",
+    "Title": "AI-Powered Flight Booking Platform",
+    "Category": "Web Development",
+    "BusinessProblem": "Airline reservation systems typically focus only on booking transactions, leaving operational decision-making such as overbooking optimization, no-show prediction, and intelligent travel assistance to separate systems. This creates fragmented workflows and limits operational efficiency.",
+    "Solution": "Developed a full-stack ASP.NET Core MVC flight booking platform that combines reservation management with AI-powered operational intelligence. Integrated ML.NET models for flight forecasting and no-show prediction, OpenAI-powered travel assistance, and MongoDB for scalable data persistence. Built a dedicated administration area for managing bookings, flights, check-ins, and predictive analytics.",
+    "Impact": "Demonstrates the integration of traditional enterprise web development with modern AI and machine learning capabilities. The project showcases scalable backend architecture, predictive analytics, and intelligent automation within a real-world airline management scenario.",
+    "Technologies": [
+      "ASP.NET Core 6",
+      "C#",
+      "MVC",
+      "MongoDB",
+      "OpenAI API",
+      "Dependency Injection",
+      "FluentValidation",
+      "JavaScript"
+    ],
+    "KeyContributions": [
+      "Designed a modular service-oriented architecture using dependency injection and interface-based services",
+      "Implemented AI-powered travel assistant integration using the OpenAI API",
+      "Developed ML.NET prediction services for no-show forecasting, overbooking recommendations, and flight regression analysis",
+      "Built a complete administration panel for managing flights, bookings, check-in operations, and predictive dashboards",
+      "Integrated MongoDB as the primary data store with strongly-typed service abstractions",
+      "Applied validation, object mapping, and maintainable backend design patterns throughout the application"
+    ],
+    "ImagePath": "/images/FlightBooking.png",
+    "IsFeatured": true,
+    "Duration": "2026"
+  },
+  {
     "Id": "enterprise-automation-platform",
     "Title": "Cross-Departmental Automation Platform",
     "Category": "Process Automation",
     "BusinessProblem": "A chemical manufacturing enterprise relied on manual, error-prone workflows across finance, procurement, and logistics departments. Repetitive data entry, document routing, and reporting tasks consumed significant staff time and introduced operational risk.",
     "Solution": "Designed and delivered a suite of 10+ Kofax RPA automation solutions, each scoped to a specific departmental workflow. Built a systematic approach to requirements capture, bot development, and regression testing that allowed rapid iteration across departments. Enhanced and maintained existing automations as business processes evolved.",
     "Impact": "Eliminated thousands of hours of manual annual workload across multiple departments. Increased process reliability and data consistency. Enabled staff to redirect effort from repetitive tasks to higher-value work.",
-    "Technologies": ["Kofax RPA", "MS SQL Server", "REST APIs", "Windows Task Scheduler", "Report Builder"],
+    "Technologies": [ "Kofax RPA", "XML" ],
     "KeyContributions": [
       "End-to-end automation lifecycle ownership: scoping, development, testing, deployment, and maintenance",
       "Cross-functional collaboration with department heads to identify and prioritize automation candidates",
       "Implementation of performance improvements and reliability enhancements on existing bot portfolio",
       "Documentation of automation architecture and runbooks for operational support teams"
     ],
-    "ImagePath": "/images/project-placeholder.svg",
+    "ImagePath": "/images/kofax.jpg",
     "IsFeatured": true,
-    "Duration": "Apr 2024 – Feb 2026"
+    "Duration": "2025"
   },
   {
-    "Id": "document-management-transformation",
-    "Title": "Enterprise Document Management System Rollout",
-    "Category": "Enterprise Software",
-    "BusinessProblem": "The organization lacked a centralized, governed approach to document management, resulting in version control issues, compliance gaps, and inefficient retrieval workflows across departments.",
-    "Solution": "Actively participated in the full project lifecycle of an M-Files enterprise DMS implementation — from requirements gathering and system configuration through integration, user training, and production go-live. Bridged the gap between business stakeholders and technical implementation.",
-    "Impact": "Delivered a compliant, centralized document management environment aligned to ISO 27001 governance requirements. Reduced document retrieval time and eliminated version control ambiguity across participating departments.",
-    "Technologies": ["M-Files", "MS SQL Server", "Report Builder", "SQL Views", "Windows Server"],
-    "KeyContributions": [
-      "Requirements analysis and gap assessment against existing document workflows",
-      "M-Files vault configuration and metadata schema design",
-      "SQL view development to expose M-Files data for business reporting",
-      "Structured Report Builder report creation for operational analytics",
-      "ISO 27001 documentation alignment for the DMS implementation"
+    "Id": "HR-application-processing-automation",
+    "Title": "HR Application Processing & Candidate Tracking Automation",
+    "Category": "Business Process Automation",
+    "BusinessProblem": "Job and internship applications submitted through the company's website were delivered directly to the Human Resources mailbox. Processing each email manually and maintaining an up-to-date candidate tracking spreadsheet required repetitive effort and increased the risk of inconsistent or incomplete records.",
+    "Solution": "Designed an automated workflow using Microsoft Power Automate to monitor incoming HR application emails, extract candidate information, and populate a centralized Excel tracker. Published the workbook through SharePoint, providing the HR team with a shared, always up-to-date repository for reviewing and managing candidate applications.",
+    "Impact": "Standardized candidate data collection, eliminated manual data entry, and improved collaboration across the Human Resources team by providing a centralized and continuously updated recruitment tracking system.",
+    "Technologies": [
+      "Microsoft Power Automate",
+      "Microsoft SharePoint",
+      "Microsoft Excel",
+      "Microsoft Outlook",
+      "Microsoft 365",
+      "RPA"
     ],
-    "ImagePath": "/images/project-placeholder.svg",
-    "IsFeatured": true,
-    "Duration": "Apr 2024 – Feb 2026"
-  },
-  {
-    "Id": "financial-document-integration",
-    "Title": "e-Invoice Transformation & EDI Integration Engine",
-    "Category": "System Integration",
-    "BusinessProblem": "Enterprise clients required accurate, legally compliant invoice visualization and secure electronic document interchange with trading partners — spanning multiple countries, formats, and communication protocols.",
-    "Solution": "Developed and maintained XSLT transformation pipelines for invoice rendering across multiple document schemas. Managed AS2 and OFTP2 certificate exchanges to establish and maintain secure EDI channels between clients and their trading partners.",
-    "Impact": "Enabled seamless document exchange compliance for enterprise clients operating in multiple jurisdictions. Reduced certificate exchange turnaround time and improved invoice rendering accuracy for high-volume financial workflows.",
-    "Technologies": ["XSLT", "XML", "AS2", "OFTP2", "EDI", "REST", "SOAP", "JSON"],
     "KeyContributions": [
-      "XSLT template authoring for invoice visualization across multiple national formats",
-      "Certificate management and AS2/OFTP2 secure channel configuration",
-      "Root cause analysis and resolution of complex document transformation defects",
-      "Technical liaison between enterprise clients and product engineering teams"
+      "Designed and implemented an automated workflow for processing job and internship application emails",
+      "Extracted candidate information from incoming emails and transformed it into structured records",
+      "Automatically maintained a centralized Excel-based recruitment tracker",
+      "Integrated SharePoint to provide secure, shared access for the Human Resources team",
+      "Reduced manual administrative effort and improved consistency of recruitment data",
+      "Enhanced collaboration by ensuring all HR personnel worked from a single, continuously updated data source"
     ],
-    "ImagePath": "/images/project-placeholder.svg",
-    "IsFeatured": true,
-    "Duration": "Aug 2020 – Mar 2024"
-  },
-  {
-    "Id": "internal-operations-desktop-suite",
-    "Title": "Internal Operations Desktop Application Suite",
-    "Category": "Backend Development",
-    "BusinessProblem": "Enterprise workflows that fell outside the coverage of existing ERP and document management systems required custom tooling — purpose-built for specific operational teams with unique data management and reporting needs.",
-    "Solution": "Developed .NET Windows Forms desktop applications with data access layers built on LLBLGen ORM. Implemented structured data access patterns that improved application maintainability and enabled faster feature iteration.",
-    "Impact": "Delivered tailored operational tools that integrated with existing data infrastructure, enabling domain teams to manage workflows not supported by off-the-shelf enterprise systems.",
-    "Technologies": ["C#", ".NET Framework", "Windows Forms", "LLBLGen ORM", "MS SQL Server", "PL/SQL", "Oracle TOAD"],
-    "KeyContributions": [
-      "Application architecture and UI design for data-heavy desktop workflows",
-      "LLBLGen ORM schema modeling and data access layer implementation",
-      "SQL and PL/SQL query development for data retrieval and reporting",
-      "Database performance optimization using Oracle TOAD"
-    ],
-    "ImagePath": "/images/project-placeholder.svg",
+    "ImagePath": "/images/PowerAutomate.jpg",
     "IsFeatured": false,
-    "Duration": "Apr 2024 – Feb 2026"
+    "Duration": "2025"
   }
 ]

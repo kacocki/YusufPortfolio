@@ -14,11 +14,11 @@
     "Name": "Databases",
     "Icon": "database",
     "Skills": [
-      { "Name": "SQL Server", "Proficiency": 90, "Level": "Expert" },
-      { "Name": "Oracle / PL/SQL", "Proficiency": 82, "Level": "Advanced" },
-      { "Name": "MySQL", "Proficiency": 72, "Level": "Intermediate" },
-      { "Name": "MongoDB", "Proficiency": 60, "Level": "Intermediate" },
-      { "Name": "Redis", "Proficiency": 55, "Level": "Intermediate" }
+      { "Name": "MS SQL Server", "Proficiency": 90, "Level": "Advanced" },
+      { "Name": "Oracle - PL/SQL (TOAD)", "Proficiency": 82, "Level": "Advanced" },
+      { "Name": "MySQL", "Proficiency": 65, "Level": "intermediate" },
+      { "Name": "MongoDB", "Proficiency": 75, "Level": "intermediate" },
+      { "Name": "Redis", "Proficiency": 50, "Level": "intermediate" }
     ]
   },
   {
@@ -26,10 +26,10 @@
     "Icon": "settings",
     "Skills": [
       { "Name": "Kofax RPA", "Proficiency": 92, "Level": "Expert" },
-      { "Name": "M-Files DMS", "Proficiency": 85, "Level": "Advanced" },
-      { "Name": "Power Automate", "Proficiency": 70, "Level": "Advanced" },
-      { "Name": "Oracle EBS", "Proficiency": 68, "Level": "Intermediate" },
-      { "Name": "Report Builder", "Proficiency": 80, "Level": "Advanced" }
+      { "Name": "M-Files", "Proficiency": 85, "Level": "Expert" },
+      { "Name": "Power Automate", "Proficiency": 65, "Level": "intermediate" },
+      { "Name": "Oracle EBS", "Proficiency": 65, "Level": "intermediate" },
+      { "Name": "Report Builder", "Proficiency": 50, "Level": "intermediate" }
     ]
   },
   {
@@ -39,7 +39,7 @@
       { "Name": "REST APIs", "Proficiency": 85, "Level": "Advanced" },
       { "Name": "XSLT / XML", "Proficiency": 82, "Level": "Advanced" },
       { "Name": "SOAP", "Proficiency": 75, "Level": "Advanced" },
-      { "Name": "AS2 / OFTP2", "Proficiency": 72, "Level": "Advanced" },
+      //{ "Name": "AS2 / OFTP2", "Proficiency": 72, "Level": "Advanced" },
       { "Name": "JSON", "Proficiency": 90, "Level": "Expert" }
     ]
   },
@@ -47,11 +47,11 @@
     "Name": "DevOps & Tools",
     "Icon": "tool",
     "Skills": [
-      { "Name": "Git", "Proficiency": 60, "Level": "Intermediate" },
-      { "Name": "Docker", "Proficiency": 65, "Level": "Intermediate" },
+      { "Name": "Git", "Proficiency": 75, "Level": "Advanced" },
+      { "Name": "Docker", "Proficiency": 65, "Level": "intermediate" },
       { "Name": "Visual Studio", "Proficiency": 90, "Level": "Expert" },
-      { "Name": "Postman", "Proficiency": 85, "Level": "Advanced" },
-      { "Name": "Oracle TOAD", "Proficiency": 80, "Level": "Advanced" }
+      { "Name": "Postman", "Proficiency": 75, "Level": "Advanced" }
+      //{ "Name": "Oracle TOAD", "Proficiency": 80, "Level": "Advanced" }
     ]
   }
 ]
